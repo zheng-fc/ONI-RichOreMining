@@ -1,0 +1,3 @@
+title: "Rich Ore Mining / 矿石与煤矿多倍掉落"
+description: "【由 AI 开发制作】采用白名单机制，在挖掘金属矿石（铜矿、铁矿、金汞齐、铝矿、黑钨矿、钴矿等 12 种）、天然精炼金属（含铅等 10 种）与煤炭时按设定倍率掉落（1~50 倍，默认 10 倍，以原版 50% 挖掘掉落量为 1 倍基准），普通岩石/泥土/冰块保持原版不变；支持小人挖掘与自动采矿机、稀有放射性金属独立开关与自定义元素 ID，杜绝建造拆除刷金属漏洞。\n\n[Powered by AI] Whitelist-based mining drop multiplier (1x–50x, default 10x of vanilla 50% dig yield) for Metal Ores (12 types), Natural Refined Metals (10 types including Lead), and Coal, while keeping ordinary rocks, dirt, and ice untouched. Supports both Duplicant digging and Auto-Miners, optional Rare/Radioactive Metals toggle, custom element IDs, and built-in anti-exploit protection.\nSource: https://github.com/zheng-fc/ONI-RichOreMining"
+staticID: "RichOreMining"

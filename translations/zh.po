@@ -1,0 +1,85 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: RichOreMining 1.0.0\n"
+"POT-Creation-Date: 2026-04-01 00:00+0000\n"
+"PO-Revision-Date: 2026-04-01 00:00+0000\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Application: Oxygen Not Included\n"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.CATEGORY_MULTIPLIER
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.CATEGORY_MULTIPLIER"
+msgid "Drop Multiplier (1x-50x)"
+msgstr "掉落倍率设置 (1~50倍)"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.CATEGORY_WHITELIST
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.CATEGORY_WHITELIST"
+msgid "Resource Whitelist"
+msgstr "资源白名单分类"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.CATEGORY_CUSTOM
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.CATEGORY_CUSTOM"
+msgid "Custom Whitelist"
+msgstr "自定义扩展白名单"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.DROP_MULTIPLIER.NAME
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.DROP_MULTIPLIER.NAME"
+msgid "Mining Drop Multiplier"
+msgstr "挖掘掉落倍率"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.DROP_MULTIPLIER.TOOLTIP
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.DROP_MULTIPLIER.TOOLTIP"
+msgid "Multiplier applied to whitelisted tiles when dug by Duplicants or Auto-Miners (1x-50x, default 10x).\nCalculated relative to the vanilla 50% dig yield: Drop = TileMass * 0.5 * Multiplier (1x = vanilla; 10x = 10x vanilla drop = 5x original tile mass)."
+msgstr "设置复制人或自动采矿机挖掘白名单方块时的掉落倍率（1~50 倍，默认 10 倍）。\n以原版 50% 挖掘掉落量为 1 倍基准：最终掉落 = 方块质量 × 0.5 × 倍率（1 倍 = 原版无改动；10 倍 = 原版掉落的 10 倍 = 方块原始质量的 5 倍）。"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_METAL_ORES.NAME
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_METAL_ORES.NAME"
+msgid "Metal Ores"
+msgstr "金属矿石"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_METAL_ORES.TOOLTIP
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_METAL_ORES.TOOLTIP"
+msgid "Multiply drops when digging standard Metal Ores (12 types): Copper Ore, Iron Ore, Gold Amalgam, Aluminum Ore, Wolframite, Cobaltite, Pyrite, Electrum, Cinnabar Ore, Nickel Ore, Zinc Ore, and Galena."
+msgstr "开启后，挖掘全部 12 种常规金属矿石时按倍率掉落：铜矿、铁矿、金汞齐、铝矿、黑钨矿、钴矿、黄铁矿、琥珀金、朱砂矿、镍矿、锌矿、方铅矿。"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_REFINED_METALS.NAME
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_REFINED_METALS.NAME"
+msgid "Natural Refined Metals (incl. Lead)"
+msgstr "天然精炼金属（含铅）"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_REFINED_METALS.TOOLTIP
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_REFINED_METALS.TOOLTIP"
+msgid "Multiply drops when digging natural Refined Metal tiles (10 types): Lead, Copper, Iron, Gold, Aluminum, Cobalt, Tungsten, Solid Mercury, Nickel, and Zinc.\nDeconstructing player-built Metal Tiles or Buildings is never multiplied."
+msgstr "开启后，挖掘天然精炼金属方块（10 种）时按倍率掉落：铅、铜、铁、金、铝、钴、钨、固态汞、镍、锌。\n拆除玩家建造的金属砖或任何建筑绝不会触发多倍掉落。"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_COAL.NAME
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_COAL.NAME"
+msgid "Coal"
+msgstr "煤炭"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_COAL.TOOLTIP
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_COAL.TOOLTIP"
+msgid "Multiply drops when digging Coal (Carbon) tiles. Other consumable ores (Salt, Rust, Peat, Phosphorus, etc.) remain unchanged unless added below."
+msgstr "开启后，挖掘煤炭（Carbon）方块时按倍率掉落。其他消耗性矿石（盐、铁锈、泥炭、磷等）默认保持原版不变，如需加倍可在下方手动添加。"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_RARE_AND_RADIOACTIVE.NAME
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_RARE_AND_RADIOACTIVE.NAME"
+msgid "Rare & Radioactive Metals"
+msgstr "稀有与放射性金属"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_RARE_AND_RADIOACTIVE.TOOLTIP
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.INCLUDE_RARE_AND_RADIOACTIVE.TOOLTIP"
+msgid "When enabled, also multiplies Uranium Ore, Depleted Uranium, Niobium, and Iridium (disabled by default to preserve late-game nuclear and space progression)."
+msgstr "开启后，同时对铀矿、贫铀、铌、铱启用倍率掉落（默认关闭，以保持中后期核电与太空资源平衡）。"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.CUSTOM_ELEMENT_IDS.NAME
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.CUSTOM_ELEMENT_IDS.NAME"
+msgid "Extra Custom Element IDs"
+msgstr "额外自定义白名单元素 ID"
+
+#. RichOreMining.STRINGS.RICHOREMINING.OPTIONS.CUSTOM_ELEMENT_IDS.TOOLTIP
+msgctxt "RichOreMining.STRINGS.RICHOREMINING.OPTIONS.CUSTOM_ELEMENT_IDS.TOOLTIP"
+msgid "Optional comma-separated SimHashes element IDs to add to the whitelist (case-insensitive, e.g. Peat, Rust, Fossil, Diamond, Graphite). Takes effect immediately without restarting."
+msgstr "可选填逗号分隔的 SimHashes 元素 ID（不区分大小写，例如 Peat, Rust, Fossil, Diamond, Graphite），将其额外加入多倍掉落白名单。保存后立即生效，无需重启游戏。"
